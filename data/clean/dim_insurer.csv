@@ -1,0 +1,67 @@
+insurer_id,canonical_name,segment,sector,status_note
+LIFE_LIC,Life Insurance Corporation of India,Life,Public,Active
+LIFE_ACKO,Acko Life Insurance Ltd.,Life,Private,Started FY 2023-24
+LIFE_ABSL,Aditya Birla Sun Life Insurance Co. Ltd.,Life,Private,Active
+LIFE_AGEAS,Ageas Federal Life Insurance Co. Ltd.,Life,Private,Active
+LIFE_AVIVA,Aviva Life Insurance Co. India Ltd.,Life,Private,Active
+LIFE_AXIS_MAX,Axis Max Life Insurance Ltd.,Life,Private,Renamed from Max Life Dec 2024
+LIFE_BAJAJ,Bajaj Allianz Life Insurance Co. Ltd.,Life,Private,Active
+LIFE_BANDHAN,Bandhan Life Insurance Ltd.,Life,Private,Renamed from Aegon Life Apr 2024
+LIFE_BHARTI_AXA,Bharti AXA Life Insurance Co. Ltd.,Life,Private,Active
+LIFE_CANARA_HSBC,Canara HSBC Life Insurance Co. Ltd.,Life,Private,Active
+LIFE_CREDITACCESS,CreditAccess Life Insurance Ltd.,Life,Private,Started FY 2023-24
+LIFE_EDELWEISS,Edelweiss Life Insurance Co. Ltd.,Life,Private,Renamed from Edelweiss Tokio Jun 2024
+LIFE_EXIDE,Exide Life Insurance Co. Ltd.,Life,Private,Merged into HDFC Life Oct 2022
+LIFE_FUTURE,Future Generali India Life Insurance Co. Ltd.,Life,Private,Active
+LIFE_GODIGIT,Go Digit Life Insurance Ltd.,Life,Private,Started FY 2023-24
+LIFE_HDFC,HDFC Life Insurance Co. Ltd.,Life,Private,Active (Absorbed Exide Life Oct 2022)
+LIFE_ICICI_PRU,ICICI Prudential Life Insurance Co. Ltd.,Life,Private,Active
+LIFE_INDIAFIRST,IndiaFirst Life Insurance Co. Ltd.,Life,Private,Active
+LIFE_KOTAK,Kotak Mahindra Life Insurance Co. Ltd.,Life,Private,Active
+LIFE_PNB_METLIFE,PNB MetLife India Insurance Co. Ltd.,Life,Private,Active
+LIFE_PRAMERICA,Pramerica Life Insurance Co. Ltd.,Life,Private,Active
+LIFE_RELIANCE,Reliance Nippon Life Insurance Co. Ltd.,Life,Private,Active
+LIFE_SAHARA,Sahara India Life Insurance Co. Ltd.,Life,Private,Business transferred to SBI Life Jun 2023
+LIFE_SBI,SBI Life Insurance Co. Ltd.,Life,Private,Active (Absorbed Sahara portfolio Jun 2023)
+LIFE_SHRIRAM,Shriram Life Insurance Co. Ltd.,Life,Private,Active
+LIFE_SUD,Star Union Dai-ichi Life Insurance Co. Ltd.,Life,Private,Active
+LIFE_TATA_AIA,Tata AIA Life Insurance Co. Ltd.,Life,Private,Active
+NL_NATIONAL,National Insurance Co. Ltd.,General,Public,Active
+NL_NEW_INDIA,The New India Assurance Co. Ltd.,General,Public,Active
+NL_ORIENTAL,The Oriental Insurance Co. Ltd.,General,Public,Active
+NL_UNITED_INDIA,United India Insurance Co. Ltd.,General,Public,Active
+NL_ACKO,Acko General Insurance Ltd.,General,Private,Active
+NL_BAJAJ,Bajaj Allianz General Insurance Co. Ltd.,General,Private,Active
+NL_BHARTI_AXA,Bharti AXA General Insurance Co. Ltd.,General,Private,Demerged into ICICI Lombard Apr 2021
+NL_CHOLA,Cholamandalam MS General Insurance Co. Ltd.,General,Private,Active
+NL_FUTURE,Future Generali India Insurance Co. Ltd.,General,Private,Active
+NL_GODIGIT,Go Digit General Insurance Ltd.,General,Private,Active
+NL_HDFC_ERGO,HDFC ERGO General Insurance Co. Ltd.,General,Private,Active (Merged L&T GI & HDFC ERGO Health)
+NL_HDFC_ERGO_PRE,HDFC ERGO General Insurance Co. Ltd. (Pre-Merger),General,Private,Pre-2017 entity before L&T GI merger
+NL_ICICI_LOMBARD,ICICI Lombard General Insurance Co. Ltd.,General,Private,Active (Absorbed Bharti AXA GI Apr 2021)
+NL_IFFCO_TOKIO,IFFCO Tokio General Insurance Co. Ltd.,General,Private,Active
+NL_KSHEMA,Kshema General Insurance Ltd.,General,Private,Started FY 2023-24
+NL_LIBERTY,Liberty General Insurance Ltd.,General,Private,Active
+NL_MAGMA,Magma HDI General Insurance Co. Ltd.,General,Private,Active
+NL_NAVI,Navi General Insurance Ltd.,General,Private,Active
+NL_RAHEJA_QBE,Raheja QBE General Insurance Co. Ltd.,General,Private,Active
+NL_RELIANCE_GEN,Reliance General Insurance Co. Ltd.,General,Private,Active
+NL_ROYAL_SUNDARAM,Royal Sundaram General Insurance Co. Ltd.,General,Private,Active
+NL_SBI_GEN,SBI General Insurance Co. Ltd.,General,Private,Active
+NL_SHRIRAM_GEN,Shriram General Insurance Co. Ltd.,General,Private,Active
+NL_TATA_AIG,Tata AIG General Insurance Co. Ltd.,General,Private,Active
+NL_UNIVERSAL_SOMPO,Universal Sompo General Insurance Co. Ltd.,General,Private,Active
+NL_ZUNO,Zuno General Insurance Co. Ltd.,General,Private,Formerly Edelweiss General
+NL_ZURICH_KOTAK,Zurich Kotak General Insurance Co. (India) Ltd.,General,Private,Formerly Kotak Mahindra General
+NL_AIC,Agriculture Insurance Company of India Ltd.,Specialized,Public,Active
+NL_ECGC,ECGC Ltd.,Specialized,Public,Active
+SAHI_ADITYA_BIRLA,Aditya Birla Health Insurance Co. Ltd.,Stand-Alone Health,Private,Active
+SAHI_CARE,Care Health Insurance Ltd.,Stand-Alone Health,Private,Active
+SAHI_GALAXY,Galaxy Health and Allied Insurance Co. Ltd.,Stand-Alone Health,Private,Started FY 2024-25
+SAHI_HDFC_HEALTH,HDFC ERGO Health Insurance Co. Ltd.,Stand-Alone Health,Private,Merged into HDFC ERGO General Mar 2020
+SAHI_MANIPAL_CIGNA,ManipalCigna Health Insurance Co. Ltd.,Stand-Alone Health,Private,Active
+SAHI_NARAYANA,Narayana Health Insurance Co. Ltd.,Stand-Alone Health,Private,Started FY 2024-25
+SAHI_NIVA_BUPA,Niva Bupa Health Insurance Co. Ltd.,Stand-Alone Health,Private,Active
+SAHI_RELIANCE_HEALTH,Reliance Health Insurance Ltd.,Stand-Alone Health,Private,Stopped new business Nov 2019; portfolio moved to Reliance General
+SAHI_STAR,Star Health & Allied Insurance Co. Ltd.,Stand-Alone Health,Private,Active
+RE_GIC,General Insurance Corporation of India,Reinsurance,Public,Active

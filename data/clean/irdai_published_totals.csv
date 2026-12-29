@@ -1,0 +1,335 @@
+table_name,metric,sector_group,fiscal_year,published_total
+Table 2,total_premium_cr,Private,2015-16,100499.026955
+Table 2,total_premium_cr,Private,2016-17,117989.25207916301
+Table 2,total_premium_cr,Private,2017-18,140586.23488699997
+Table 2,total_premium_cr,Private,2018-19,170626.96
+Table 2,total_premium_cr,Private,2019-20,193520.587229
+Table 2,total_premium_cr,Private,2020-21,225444.48045000003
+Table 2,total_premium_cr,Private,2021-22,264589.1683377879
+Table 2,total_premium_cr,Private,2022-23,307835.82917876204
+Table 2,total_premium_cr,Private,2023-24,354177.54361747607
+Table 2,total_premium_cr,Private,2024-25,396922.814697116
+Table 2,total_premium_cr,Grand Total,2015-16,366943.232555
+Table 2,total_premium_cr,Grand Total,2016-17,418476.61187916296
+Table 2,total_premium_cr,Grand Total,2017-18,458809.4404869999
+Table 2,total_premium_cr,Grand Total,2018-19,508132.03
+Table 2,total_premium_cr,Grand Total,2019-20,572910.186229
+Table 2,total_premium_cr,Grand Total,2020-21,628731.03525
+Table 2,total_premium_cr,Grand Total,2021-22,692614.139837788
+Table 2,total_premium_cr,Grand Total,2022-23,782503.965478762
+Table 2,total_premium_cr,Grand Total,2023-24,829929.463617476
+Table 2,total_premium_cr,Grand Total,2024-25,885771.734697116
+Table 3,new_business_premium_cr,Private,2015-16,40874.484726999995
+Table 3,new_business_premium_cr,Private,2016-17,50619.365775558006
+Table 3,new_business_premium_cr,Private,2017-18,59482.208562
+Table 3,new_business_premium_cr,Private,2018-19,72667.07943600001
+Table 3,new_business_premium_cr,Private,2019-20,80986.13931600002
+Table 3,new_business_premium_cr,Private,2020-21,94270.37334881001
+Table 3,new_business_premium_cr,Private,2021-22,115935.643434745
+Table 3,new_business_premium_cr,Private,2022-23,139175.219418772
+Table 3,new_business_premium_cr,Private,2023-24,155734.05412150602
+Table 3,new_business_premium_cr,Private,2024-25,170978.465463467
+Table 3,new_business_premium_cr,Grand Total,2015-16,138765.994327
+Table 3,new_business_premium_cr,Grand Total,2016-17,175202.678375558
+Table 3,new_business_premium_cr,Grand Total,2017-18,194153.904562
+Table 3,new_business_premium_cr,Grand Total,2018-19,215003.037436
+Table 3,new_business_premium_cr,Grand Total,2019-20,259262.378016
+Table 3,new_business_premium_cr,Grand Total,2020-21,278699.92358701
+Table 3,new_business_premium_cr,Grand Total,2021-22,314867.81873474503
+Table 3,new_business_premium_cr,Grand Total,2022-23,371225.818427772
+Table 3,new_business_premium_cr,Grand Total,2023-24,378405.451191306
+Table 3,new_business_premium_cr,Grand Total,2024-25,397763.943288867
+Table 15,total_claims_policies,Private,2021-22,241820.0
+Table 15,claims_paid_policies,Private,2021-22,237245.0
+Table 15,claims_paid_amount_cr,Private,2021-22,17409.192874598797
+Table 15,total_claims_policies,Private,2022-23,154917.0
+Table 15,claims_paid_policies,Private,2022-23,151843.0
+Table 15,claims_paid_amount_cr,Private,2022-23,10218.149433149714
+Table 15,total_claims_policies,Private,2023-24,155058.0
+Table 15,claims_paid_policies,Private,2023-24,153297.0
+Table 15,claims_paid_amount_cr,Private,2023-24,11004.743501741572
+Table 15,total_claims_policies,Private,2024-25,165369.0
+Table 15,claims_paid_policies,Private,2024-25,163735.0
+Table 15,claims_paid_amount_cr,Private,2024-25,12903.469641963016
+Table 15,total_claims_policies,Grand Total,2021-22,1608924.0
+Table 15,claims_paid_policies,Grand Total,2021-22,1587110.0
+Table 15,claims_paid_amount_cr,Grand Total,2021-22,45817.5728745988
+Table 15,total_claims_policies,Grand Total,2022-23,1077124.0
+Table 15,claims_paid_policies,Grand Total,2022-23,1060419.0
+Table 15,claims_paid_amount_cr,Grand Total,2022-23,28615.919433149713
+Table 15,total_claims_policies,Grand Total,2023-24,1000045.0
+Table 15,claims_paid_policies,Grand Total,2023-24,982615.0
+Table 15,claims_paid_amount_cr,Grand Total,2023-24,28867.613501741573
+Table 15,total_claims_policies,Grand Total,2024-25,1034455.0
+Table 15,claims_paid_policies,Grand Total,2024-25,1011880.0
+Table 15,claims_paid_amount_cr,Grand Total,2024-25,33696.839641963015
+Table 40,gross_direct_premium_cr,Public,2015-16,50644.24
+Table 40,gross_direct_premium_cr,Public,2016-17,63060.10662491
+Table 40,gross_direct_premium_cr,Public,2017-18,70569.7766436064
+Table 40,gross_direct_premium_cr,Public,2018-19,71693.15036827
+Table 40,gross_direct_premium_cr,Public,2019-20,76539.048526727
+Table 40,gross_direct_premium_cr,Public,2020-21,75211.294173829
+Table 40,gross_direct_premium_cr,Public,2021-22,78335.4452752
+Table 40,gross_direct_premium_cr,Public,2022-23,86324.8089
+Table 40,gross_direct_premium_cr,Public,2023-24,94191.2026
+Table 40,gross_direct_premium_cr,Public,2024-25,99225.305696729
+Table 40,gross_direct_premium_cr,Private,2015-16,39694.07
+Table 40,gross_direct_premium_cr,Private,2016-17,53804.96
+Table 40,gross_direct_premium_cr,Private,2017-18,65419.81541654491
+Table 40,gross_direct_premium_cr,Private,2018-19,81287.16063574055
+Table 40,gross_direct_premium_cr,Private,2019-20,90743.94325000746
+Table 40,gross_direct_premium_cr,Private,2020-21,98000.96322462798
+Table 40,gross_direct_premium_cr,Private,2021-22,109753.36939637699
+Table 40,gross_direct_premium_cr,Private,2022-23,131941.833975
+Table 40,gross_direct_premium_cr,Private,2023-24,155090.19219000003
+Table 40,gross_direct_premium_cr,Private,2024-25,162897.67565248432
+Table 40,gross_direct_premium_cr,Specialized,2015-16,4841.95
+Table 40,gross_direct_premium_cr,Specialized,2016-17,8247.1848714
+Table 40,gross_direct_premium_cr,Specialized,2017-18,9133.807191
+Table 40,gross_direct_premium_cr,Specialized,2018-19,8148.418247147
+Table 40,gross_direct_premium_cr,Specialized,2019-20,10436.7094177
+Table 40,gross_direct_premium_cr,Specialized,2020-21,13114.8519607
+Table 40,gross_direct_premium_cr,Specialized,2021-22,15046.826781
+Table 40,gross_direct_premium_cr,Specialized,2022-23,15817.32058
+Table 40,gross_direct_premium_cr,Specialized,2023-24,11211.343
+Table 40,gross_direct_premium_cr,Specialized,2024-25,11108.097863199999
+Table 40,gross_direct_premium_cr,Stand-Alone Health,2015-16,4152.67
+Table 40,gross_direct_premium_cr,Stand-Alone Health,2016-17,5857.83064604
+Table 40,gross_direct_premium_cr,Stand-Alone Health,2017-18,8314.280663313897
+Table 40,gross_direct_premium_cr,Stand-Alone Health,2018-19,11354.036393183951
+Table 40,gross_direct_premium_cr,Stand-Alone Health,2019-20,14472.893037736012
+Table 40,gross_direct_premium_cr,Stand-Alone Health,2020-21,15755.191299677
+Table 40,gross_direct_premium_cr,Stand-Alone Health,2021-22,20867.17676134495
+Table 40,gross_direct_premium_cr,Stand-Alone Health,2022-23,26243.85267868932
+Table 40,gross_direct_premium_cr,Stand-Alone Health,2023-24,33119.302429999996
+Table 40,gross_direct_premium_cr,Stand-Alone Health,2024-25,38435.253729158096
+Table 40,gross_direct_premium_cr,Grand Total,2015-16,99332.93
+Table 40,gross_direct_premium_cr,Grand Total,2016-17,130970.09
+Table 40,gross_direct_premium_cr,Grand Total,2017-18,153437.6799144652
+Table 40,gross_direct_premium_cr,Grand Total,2018-19,172482.7656443415
+Table 40,gross_direct_premium_cr,Grand Total,2019-20,192192.59423217046
+Table 40,gross_direct_premium_cr,Grand Total,2020-21,202082.300658834
+Table 40,gross_direct_premium_cr,Grand Total,2021-22,224002.81821392194
+Table 40,gross_direct_premium_cr,Grand Total,2022-23,260327.8161336893
+Table 40,gross_direct_premium_cr,Grand Total,2023-24,293612.04022
+Table 40,gross_direct_premium_cr,Grand Total,2024-25,311666.33294157137
+Table 45,net_earned_premium_cr,Public,2018-19,55593.845656957
+Table 45,claims_incurred_net_cr,Public,2018-19,57514.895725521
+Table 45,commission_and_expenses_cr,Public,2018-19,16575.80120813401
+Table 45,premium_deficiency_cr,Public,2018-19,36.1036
+Table 45,underwriting_profit_loss_cr,Public,2018-19,-18532.954876698
+Table 45,net_earned_premium_cr,Public,2019-20,57880.54249787199
+Table 45,claims_incurred_net_cr,Public,2019-20,56887.495188535
+Table 45,commission_and_expenses_cr,Public,2019-20,19770.497462942978
+Table 45,premium_deficiency_cr,Public,2019-20,-36.1036
+Table 45,underwriting_profit_loss_cr,Public,2019-20,-18741.346553605992
+Table 45,net_earned_premium_cr,Public,2020-21,62420.12285034599
+Table 45,claims_incurred_net_cr,Public,2020-21,54604.679284640995
+Table 45,commission_and_expenses_cr,Public,2020-21,21012.965214743
+Table 45,premium_deficiency_cr,Public,2020-21,300.23
+Table 45,underwriting_profit_loss_cr,Public,2020-21,-13497.751649038
+Table 45,net_earned_premium_cr,Public,2021-22,66561.916267086
+Table 45,claims_incurred_net_cr,Public,2021-22,67986.459525799
+Table 45,commission_and_expenses_cr,Public,2021-22,19103.045484525002
+Table 45,premium_deficiency_cr,Public,2021-22,-84.034734
+Table 45,underwriting_profit_loss_cr,Public,2021-22,-20443.554009237992
+Table 45,net_earned_premium_cr,Public,2022-23,71345.8254108624
+Table 45,claims_incurred_net_cr,Public,2022-23,70643.4807780869
+Table 45,commission_and_expenses_cr,Public,2022-23,26235.093531586
+Table 45,premium_deficiency_cr,Public,2022-23,-216.1920921
+Table 45,underwriting_profit_loss_cr,Public,2022-23,-25316.556806710512
+Table 45,net_earned_premium_cr,Public,2023-24,80188.33868345548
+Table 45,claims_incurred_net_cr,Public,2023-24,77970.82677032231
+Table 45,commission_and_expenses_cr,Public,2023-24,21079.98440804401
+Table 45,premium_deficiency_cr,Public,2023-24,0.0
+Table 45,underwriting_profit_loss_cr,Public,2023-24,-18862.472494910828
+Table 45,net_earned_premium_cr,Public,2024-25,83668.97506930171
+Table 45,claims_incurred_net_cr,Public,2024-25,81410.8061358051
+Table 45,commission_and_expenses_cr,Public,2024-25,20624.54251317901
+Table 45,premium_deficiency_cr,Public,2024-25,0.0
+Table 45,underwriting_profit_loss_cr,Public,2024-25,-18366.37357968241
+Table 45,net_earned_premium_cr,Private,2018-19,47405.7920903427
+Table 45,claims_incurred_net_cr,Private,2018-19,36120.880950559535
+Table 45,commission_and_expenses_cr,Private,2018-19,14137.355241858551
+Table 45,premium_deficiency_cr,Private,2018-19,37.424946027064514
+Table 45,underwriting_profit_loss_cr,Private,2018-19,-2889.869024402435
+Table 45,net_earned_premium_cr,Private,2019-20,55586.787243728046
+Table 45,claims_incurred_net_cr,Private,2019-20,41977.620115256665
+Table 45,commission_and_expenses_cr,Private,2019-20,17273.719661722036
+Table 45,premium_deficiency_cr,Private,2019-20,-17.3243779266106
+Table 45,underwriting_profit_loss_cr,Private,2019-20,-3647.2281553240446
+Table 45,net_earned_premium_cr,Private,2020-21,58570.168010335416
+Table 45,claims_incurred_net_cr,Private,2020-21,42984.77980925242
+Table 45,commission_and_expenses_cr,Private,2020-21,19637.636395810972
+Table 45,premium_deficiency_cr,Private,2020-21,0.585355726131827
+Table 45,underwriting_profit_loss_cr,Private,2020-21,-4052.8335504541055
+Table 45,net_earned_premium_cr,Private,2021-22,67624.63402656975
+Table 45,claims_incurred_net_cr,Private,2021-22,52713.97255273065
+Table 45,commission_and_expenses_cr,Private,2021-22,23072.8824943432
+Table 45,premium_deficiency_cr,Private,2021-22,-3.9684790000000003
+Table 45,underwriting_profit_loss_cr,Private,2021-22,-8158.25254150411
+Table 45,net_earned_premium_cr,Private,2022-23,80130.65627229032
+Table 45,claims_incurred_net_cr,Private,2022-23,60201.56654944946
+Table 45,commission_and_expenses_cr,Private,2022-23,28627.69476858008
+Table 45,premium_deficiency_cr,Private,2022-23,0.20257743512714
+Table 45,underwriting_profit_loss_cr,Private,2022-23,-8698.807623174354
+Table 45,net_earned_premium_cr,Private,2023-24,95549.56790662263
+Table 45,claims_incurred_net_cr,Private,2023-24,73084.54974099784
+Table 45,commission_and_expenses_cr,Private,2023-24,33223.28434492191
+Table 45,premium_deficiency_cr,Private,2023-24,0.10350000000000001
+Table 45,underwriting_profit_loss_cr,Private,2023-24,-10758.369679297124
+Table 45,net_earned_premium_cr,Private,2024-25,106607.46736304577
+Table 45,claims_incurred_net_cr,Private,2024-25,82625.27679146398
+Table 45,commission_and_expenses_cr,Private,2024-25,36380.15724375519
+Table 45,premium_deficiency_cr,Private,2024-25,0.0
+Table 45,underwriting_profit_loss_cr,Private,2024-25,-12397.966672173385
+Table 45,net_earned_premium_cr,Specialized,2018-19,2506.079963794
+Table 45,claims_incurred_net_cr,Specialized,2018-19,2664.79904132538
+Table 45,commission_and_expenses_cr,Specialized,2018-19,141.404308797
+Table 45,premium_deficiency_cr,Specialized,2018-19,28.33
+Table 45,underwriting_profit_loss_cr,Specialized,2018-19,-328.45338632838
+Table 45,net_earned_premium_cr,Specialized,2019-20,2677.4640195
+Table 45,claims_incurred_net_cr,Specialized,2019-20,3089.708590568
+Table 45,commission_and_expenses_cr,Specialized,2019-20,248.909874
+Table 45,premium_deficiency_cr,Specialized,2019-20,18.92
+Table 45,underwriting_profit_loss_cr,Specialized,2019-20,-680.0744450679998
+Table 45,net_earned_premium_cr,Specialized,2020-21,7643.7363575
+Table 45,claims_incurred_net_cr,Specialized,2020-21,7181.2905486
+Table 45,commission_and_expenses_cr,Specialized,2020-21,369.797156
+Table 45,premium_deficiency_cr,Specialized,2020-21,207.24
+Table 45,underwriting_profit_loss_cr,Specialized,2020-21,-114.59134710000001
+Table 45,net_earned_premium_cr,Specialized,2021-22,7728.5926288
+Table 45,claims_incurred_net_cr,Specialized,2021-22,7146.9446957
+Table 45,commission_and_expenses_cr,Specialized,2021-22,456.1087386
+Table 45,premium_deficiency_cr,Specialized,2021-22,69.98
+Table 45,underwriting_profit_loss_cr,Specialized,2021-22,55.55919449999942
+Table 45,net_earned_premium_cr,Specialized,2022-23,7706.517244000001
+Table 45,claims_incurred_net_cr,Specialized,2022-23,5680.403520999999
+Table 45,commission_and_expenses_cr,Specialized,2022-23,585.9406640000001
+Table 45,premium_deficiency_cr,Specialized,2022-23,-306.52
+Table 45,underwriting_profit_loss_cr,Specialized,2022-23,1746.6930590000009
+Table 45,net_earned_premium_cr,Specialized,2023-24,6915.8570793
+Table 45,claims_incurred_net_cr,Specialized,2023-24,4604.4612366683195
+Table 45,commission_and_expenses_cr,Specialized,2023-24,553.16447399193
+Table 45,premium_deficiency_cr,Specialized,2023-24,-30.16
+Table 45,underwriting_profit_loss_cr,Specialized,2023-24,1788.3913686397498
+Table 45,net_earned_premium_cr,Specialized,2024-25,6137.794416
+Table 45,claims_incurred_net_cr,Specialized,2024-25,3375.1474163000003
+Table 45,commission_and_expenses_cr,Specialized,2024-25,651.328659678001
+Table 45,premium_deficiency_cr,Specialized,2024-25,-12.5289
+Table 45,underwriting_profit_loss_cr,Specialized,2024-25,2123.847240021999
+Table 45,net_earned_premium_cr,Stand-Alone Health,2018-19,7828.058581391261
+Table 45,claims_incurred_net_cr,Stand-Alone Health,2018-19,4750.431468395592
+Table 45,commission_and_expenses_cr,Stand-Alone Health,2018-19,3645.609093942186
+Table 45,premium_deficiency_cr,Stand-Alone Health,2018-19,0.2400366
+Table 45,underwriting_profit_loss_cr,Stand-Alone Health,2018-19,-568.2220175465166
+Table 45,net_earned_premium_cr,Stand-Alone Health,2019-20,10034.203023645216
+Table 45,claims_incurred_net_cr,Stand-Alone Health,2019-20,6435.430491451348
+Table 45,commission_and_expenses_cr,Stand-Alone Health,2019-20,4225.759718939934
+Table 45,premium_deficiency_cr,Stand-Alone Health,2019-20,24.216191900000002
+Table 45,underwriting_profit_loss_cr,Stand-Alone Health,2019-20,-651.2033786460661
+Table 45,net_earned_premium_cr,Stand-Alone Health,2020-21,8987.185709318032
+Table 45,claims_incurred_net_cr,Stand-Alone Health,2020-21,6779.088795772194
+Table 45,commission_and_expenses_cr,Stand-Alone Health,2020-21,4470.327722077207
+Table 45,premium_deficiency_cr,Stand-Alone Health,2020-21,111.4220507
+Table 45,underwriting_profit_loss_cr,Stand-Alone Health,2020-21,-2373.65285923137
+Table 45,net_earned_premium_cr,Stand-Alone Health,2021-22,16087.076955199671
+Table 45,claims_incurred_net_cr,Stand-Alone Health,2021-22,12718.5861436723
+Table 45,commission_and_expenses_cr,Stand-Alone Health,2021-22,6767.70762055473
+Table 45,premium_deficiency_cr,Stand-Alone Health,2021-22,-135.8782426
+Table 45,underwriting_profit_loss_cr,Stand-Alone Health,2021-22,-3263.338566427363
+Table 45,net_earned_premium_cr,Stand-Alone Health,2022-23,20811.969225474564
+Table 45,claims_incurred_net_cr,Stand-Alone Health,2022-23,12787.277612665408
+Table 45,commission_and_expenses_cr,Stand-Alone Health,2022-23,8553.490870295476
+Table 45,premium_deficiency_cr,Stand-Alone Health,2022-23,0.0
+Table 45,underwriting_profit_loss_cr,Stand-Alone Health,2022-23,-528.799257486321
+Table 45,net_earned_premium_cr,Stand-Alone Health,2023-24,26137.554262101075
+Table 45,claims_incurred_net_cr,Stand-Alone Health,2023-24,16630.61519728487
+Table 45,commission_and_expenses_cr,Stand-Alone Health,2023-24,10229.763251894985
+Table 45,premium_deficiency_cr,Stand-Alone Health,2023-24,0.0
+Table 45,underwriting_profit_loss_cr,Stand-Alone Health,2023-24,-722.8241870787797
+Table 45,net_earned_premium_cr,Stand-Alone Health,2024-25,31123.926274172693
+Table 45,claims_incurred_net_cr,Stand-Alone Health,2024-25,21181.54314086638
+Table 45,commission_and_expenses_cr,Stand-Alone Health,2024-25,11577.705840684663
+Table 45,premium_deficiency_cr,Stand-Alone Health,2024-25,0.0
+Table 45,underwriting_profit_loss_cr,Stand-Alone Health,2024-25,-1635.3227073783523
+Table 45,net_earned_premium_cr,Stand-Alone Health,2024-25,
+Table 45,claims_incurred_net_cr,Stand-Alone Health,2024-25,
+Table 45,commission_and_expenses_cr,Stand-Alone Health,2024-25,
+Table 45,premium_deficiency_cr,Stand-Alone Health,2024-25,
+Table 45,underwriting_profit_loss_cr,Stand-Alone Health,2024-25,
+Table 37,grievances_resolved,Private,2015-16,145125.0
+Table 37,grievances_resolved,Private,2016-17,90751.0
+Table 37,grievances_resolved,Private,2017-18,77229.0
+Table 37,grievances_resolved,Private,2018-19,61254.0
+Table 37,grievances_resolved,Private,2019-20,53272.0
+Table 37,grievances_resolved,Private,2020-21,41286.0
+Table 37,grievances_resolved,Private,2021-22,40665.0
+Table 37,grievances_resolved,Private,2022-23,42418.0
+Table 37,grievances_resolved,Private,2023-24,39558.0
+Table 37,grievances_resolved,Private,2024-25,45771.0
+Table 37,grievances_resolved,Grand Total,2015-16,209875.0
+Table 37,grievances_resolved,Grand Total,2016-17,121535.0
+Table 37,grievances_resolved,Grand Total,2017-18,154413.0
+Table 37,grievances_resolved,Grand Total,2018-19,163381.0
+Table 37,grievances_resolved,Grand Total,2019-20,162425.0
+Table 37,grievances_resolved,Grand Total,2020-21,153740.0
+Table 37,grievances_resolved,Grand Total,2021-22,154890.0
+Table 37,grievances_resolved,Grand Total,2022-23,123606.0
+Table 37,grievances_resolved,Grand Total,2023-24,120579.0
+Table 37,grievances_resolved,Grand Total,2024-25,119875.0
+Table 56,grievances_resolved,Public,2014-15,16062.0
+Table 56,grievances_resolved,Public,2015-16,17717.0
+Table 56,grievances_resolved,Public,2016-17,19049.0
+Table 56,grievances_resolved,Public,2017-18,21776.0
+Table 56,grievances_resolved,Public,2018-19,21851.0
+Table 56,grievances_resolved,Public,2019-20,22655.0
+Table 56,grievances_resolved,Public,2020-21,21348.0
+Table 56,grievances_resolved,Public,2021-22,23456.0
+Table 56,grievances_resolved,Public,2022-23,19532.0
+Table 56,grievances_resolved,Public,2023-24,21514.0
+Table 56,grievances_resolved,Private,2014-15,37715.0
+Table 56,grievances_resolved,Private,2015-16,32828.0
+Table 56,grievances_resolved,Private,2016-17,22933.0
+Table 56,grievances_resolved,Private,2017-18,13754.0
+Table 56,grievances_resolved,Private,2018-19,12092.0
+Table 56,grievances_resolved,Private,2019-20,14369.0
+Table 56,grievances_resolved,Private,2020-21,17601.0
+Table 56,grievances_resolved,Private,2021-22,24772.0
+Table 56,grievances_resolved,Private,2022-23,31462.0
+Table 56,grievances_resolved,Private,2023-24,35935.0
+Table 56,grievances_resolved,Specialized,2014-15,43.0
+Table 56,grievances_resolved,Specialized,2015-16,1.0
+Table 56,grievances_resolved,Specialized,2016-17,11.0
+Table 56,grievances_resolved,Specialized,2017-18,8.0
+Table 56,grievances_resolved,Specialized,2018-19,80.0
+Table 56,grievances_resolved,Specialized,2019-20,44.0
+Table 56,grievances_resolved,Specialized,2020-21,108.0
+Table 56,grievances_resolved,Specialized,2021-22,207.0
+Table 56,grievances_resolved,Specialized,2022-23,1249.0
+Table 56,grievances_resolved,Specialized,2023-24,1535.0
+Table 56,grievances_resolved,Stand-Alone Health,2014-15,2972.0
+Table 56,grievances_resolved,Stand-Alone Health,2015-16,2499.0
+Table 56,grievances_resolved,Stand-Alone Health,2016-17,10296.0
+Table 56,grievances_resolved,Stand-Alone Health,2017-18,7597.0
+Table 56,grievances_resolved,Stand-Alone Health,2018-19,9781.0
+Table 56,grievances_resolved,Stand-Alone Health,2019-20,12826.0
+Table 56,grievances_resolved,Stand-Alone Health,2020-21,8820.0
+Table 56,grievances_resolved,Stand-Alone Health,2021-22,16190.0
+Table 56,grievances_resolved,Stand-Alone Health,2022-23,24716.0
+Table 56,grievances_resolved,Stand-Alone Health,2023-24,34176.0
+Table 56,grievances_resolved,Grand Total,2014-15,59423.0
+Table 56,grievances_resolved,Grand Total,2015-16,60211.0
+Table 56,grievances_resolved,Grand Total,2016-17,52289.0
+Table 56,grievances_resolved,Grand Total,2017-18,43135.0
+Table 56,grievances_resolved,Grand Total,2018-19,43807.0
+Table 56,grievances_resolved,Grand Total,2019-20,49894.0
+Table 56,grievances_resolved,Grand Total,2020-21,47877.0
+Table 56,grievances_resolved,Grand Total,2021-22,64625.0
+Table 56,grievances_resolved,Grand Total,2022-23,76959.0
+Table 56,grievances_resolved,Grand Total,2023-24,93160.0
+Table 56,grievances_resolved,Specialized,2024-25,1224.0
+Table 56,grievances_resolved,Public,2024-25,30723.0
+Table 56,grievances_resolved,Stand-Alone Health,2024-25,45641.0
+Table 56,grievances_resolved,Private,2024-25,97032.0
+Table 56,grievances_resolved,Grand Total,2024-25,127755.0

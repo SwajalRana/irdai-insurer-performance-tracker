@@ -1,0 +1,21 @@
+canonical_name,segment,sector,opening_pending,new_complaints,total_to_resolve,resolved_complaints,closing_pending,resolution_rate_pct
+Life Insurance Corporation of India,Life,Public,0,74104,74104,74104,0,100.0
+Star Health & Allied Insurance Co. Ltd.,Stand-Alone Health,Private,331,20196,20527,20071,456,97.78
+National Insurance Co. Ltd.,General,Public,3596,9262,12858,6637,6221,51.62
+Care Health Insurance Ltd.,Stand-Alone Health,Private,0,10281,10281,10281,0,100.0
+United India Insurance Co. Ltd.,General,Public,45,10081,10126,9856,270,97.33
+Niva Bupa Health Insurance Co. Ltd.,Stand-Alone Health,Private,0,7970,7970,7970,0,100.0
+ICICI Lombard General Insurance Co. Ltd.,General,Private,150,7632,7782,7585,197,97.47
+The New India Assurance Co. Ltd.,General,Public,3,7765,7768,7741,27,99.65
+HDFC ERGO General Insurance Co. Ltd.,General,Private,0,7326,7326,7326,0,100.0
+The Oriental Insurance Co. Ltd.,General,Public,302,6552,6854,5265,1589,76.82
+Aditya Birla Health Insurance Co. Ltd.,Stand-Alone Health,Private,38,5291,5329,5275,54,98.99
+Axis Max Life Insurance Ltd.,Life,Private,0,5165,5165,5165,0,100.0
+HDFC Life Insurance Co. Ltd.,Life,Private,2,4744,4746,4744,0,99.96
+SBI General Insurance Co. Ltd.,General,Private,34,4469,4503,4493,10,99.78
+Bharti AXA Life Insurance Co. Ltd.,Life,Private,89,3892,3981,3812,80,95.75
+Bajaj Allianz Life Insurance Co. Ltd.,Life,Private,0,3827,3827,3827,0,100.0
+Bajaj Allianz General Insurance Co. Ltd.,General,Private,1,3806,3807,3807,0,100.0
+Shriram General Insurance Co. Ltd.,General,Private,0,3733,3733,3733,0,100.0
+IFFCO Tokio General Insurance Co. Ltd.,General,Private,68,3629,3697,3612,85,97.7
+Tata AIG General Insurance Co. Ltd.,General,Private,13,3564,3577,3555,22,99.38

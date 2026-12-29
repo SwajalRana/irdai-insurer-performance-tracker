@@ -1,0 +1,291 @@
+check_type,table_name,metric,scope,calculated,published,abs_diff,status,audit_note
+Key Uniqueness,fact_life_premium,insurer_id+fiscal_year,All rows,0.0,0.0,0.0,PASS,Exact match within tolerance
+Foreign Key Integrity,fact_life_premium,insurer_id in dim_insurer,All rows,0.0,0.0,0.0,PASS,Exact match within tolerance
+Key Uniqueness,fact_life_death_claims,insurer_id+fiscal_year,All rows,0.0,0.0,0.0,PASS,Exact match within tolerance
+Foreign Key Integrity,fact_life_death_claims,insurer_id in dim_insurer,All rows,0.0,0.0,0.0,PASS,Exact match within tolerance
+Key Uniqueness,fact_life_persistency,insurer_id+fiscal_year,All rows,0.0,0.0,0.0,PASS,Exact match within tolerance
+Foreign Key Integrity,fact_life_persistency,insurer_id in dim_insurer,All rows,0.0,0.0,0.0,PASS,Exact match within tolerance
+Key Uniqueness,fact_nonlife_premium,insurer_id+fiscal_year,All rows,0.0,0.0,0.0,PASS,Exact match within tolerance
+Foreign Key Integrity,fact_nonlife_premium,insurer_id in dim_insurer,All rows,0.0,0.0,0.0,PASS,Exact match within tolerance
+Key Uniqueness,fact_nonlife_underwriting,insurer_id+fiscal_year,All rows,0.0,0.0,0.0,PASS,Exact match within tolerance
+Foreign Key Integrity,fact_nonlife_underwriting,insurer_id in dim_insurer,All rows,0.0,0.0,0.0,PASS,Exact match within tolerance
+Key Uniqueness,fact_solvency,insurer_id+quarter_label,All rows,0.0,0.0,0.0,PASS,Exact match within tolerance
+Foreign Key Integrity,fact_solvency,insurer_id in dim_insurer,All rows,0.0,0.0,0.0,PASS,Exact match within tolerance
+Key Uniqueness,fact_grievances,insurer_id+fiscal_year,All rows,0.0,0.0,0.0,PASS,Exact match within tolerance
+Foreign Key Integrity,fact_grievances,insurer_id in dim_insurer,All rows,0.0,0.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 2,total_premium_cr,2015-16 | Private,100499.027,100499.027,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 2,total_premium_cr,2016-17 | Private,117989.2521,117989.2521,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 2,total_premium_cr,2017-18 | Private,140586.2349,140586.2349,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 2,total_premium_cr,2018-19 | Private,170626.9636,170626.96,0.0036,PASS,Exact match within tolerance
+Total Reconciliation,Table 2,total_premium_cr,2019-20 | Private,193520.5872,193520.5872,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 2,total_premium_cr,2020-21 | Private,225444.4804,225444.4805,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 2,total_premium_cr,2021-22 | Private,264589.1683,264589.1683,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 2,total_premium_cr,2022-23 | Private,307835.8292,307835.8292,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 2,total_premium_cr,2023-24 | Private,354177.5436,354177.5436,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 2,total_premium_cr,2024-25 | Private,396922.8147,396922.8147,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 2,total_premium_cr,2015-16 | Grand Total,366943.2326,366943.2326,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 2,total_premium_cr,2016-17 | Grand Total,418476.6119,418476.6119,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 2,total_premium_cr,2017-18 | Grand Total,458809.4405,458809.4405,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 2,total_premium_cr,2018-19 | Grand Total,508132.0347,508132.03,0.0047,PASS,Exact match within tolerance
+Total Reconciliation,Table 2,total_premium_cr,2019-20 | Grand Total,572910.1862,572910.1862,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 2,total_premium_cr,2020-21 | Grand Total,628731.0352,628731.0352,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 2,total_premium_cr,2021-22 | Grand Total,692614.1398,692614.1398,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 2,total_premium_cr,2022-23 | Grand Total,782503.9655,782503.9655,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 2,total_premium_cr,2023-24 | Grand Total,829929.4636,829929.4636,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 2,total_premium_cr,2024-25 | Grand Total,885771.7347,885771.7347,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 3,new_business_premium_cr,2015-16 | Private,40874.4847,40874.4847,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 3,new_business_premium_cr,2016-17 | Private,50619.3658,50619.3658,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 3,new_business_premium_cr,2017-18 | Private,59482.2086,59482.2086,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 3,new_business_premium_cr,2018-19 | Private,72667.0794,72667.0794,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 3,new_business_premium_cr,2019-20 | Private,80986.1393,80986.1393,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 3,new_business_premium_cr,2020-21 | Private,94270.3733,94270.3733,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 3,new_business_premium_cr,2021-22 | Private,115935.6434,115935.6434,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 3,new_business_premium_cr,2022-23 | Private,139175.2194,139175.2194,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 3,new_business_premium_cr,2023-24 | Private,155734.0541,155734.0541,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 3,new_business_premium_cr,2024-25 | Private,170978.4655,170978.4655,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 3,new_business_premium_cr,2015-16 | Grand Total,138765.9943,138765.9943,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 3,new_business_premium_cr,2016-17 | Grand Total,175202.6784,175202.6784,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 3,new_business_premium_cr,2017-18 | Grand Total,194153.9046,194153.9046,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 3,new_business_premium_cr,2018-19 | Grand Total,215003.0374,215003.0374,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 3,new_business_premium_cr,2019-20 | Grand Total,259262.378,259262.378,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 3,new_business_premium_cr,2020-21 | Grand Total,278699.9236,278699.9236,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 3,new_business_premium_cr,2021-22 | Grand Total,314867.8187,314867.8187,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 3,new_business_premium_cr,2022-23 | Grand Total,371225.8184,371225.8184,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 3,new_business_premium_cr,2023-24 | Grand Total,378405.4512,378405.4512,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 3,new_business_premium_cr,2024-25 | Grand Total,397763.9433,397763.9433,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 15,total_claims_policies,2021-22 | Private,234541.0,241820.0,7279.0,WARN,"Verified IRDAI source quirk: Exide Life row omitted post-merger (Oct 2022), though included in IRDAI 2021-23 totals"
+Total Reconciliation,Table 15,total_claims_policies,2022-23 | Private,152774.0,154917.0,2143.0,WARN,"Verified IRDAI source quirk: Exide Life row omitted post-merger (Oct 2022), though included in IRDAI 2021-23 totals"
+Total Reconciliation,Table 15,total_claims_policies,2023-24 | Private,155058.0,155058.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 15,total_claims_policies,2024-25 | Private,165369.0,165369.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 15,total_claims_policies,2021-22 | Grand Total,1601645.0,1608924.0,7279.0,WARN,"Verified IRDAI source quirk: Exide Life row omitted post-merger (Oct 2022), though included in IRDAI 2021-23 totals"
+Total Reconciliation,Table 15,total_claims_policies,2022-23 | Grand Total,1074981.0,1077124.0,2143.0,WARN,"Verified IRDAI source quirk: Exide Life row omitted post-merger (Oct 2022), though included in IRDAI 2021-23 totals"
+Total Reconciliation,Table 15,total_claims_policies,2023-24 | Grand Total,1000045.0,1000045.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 15,total_claims_policies,2024-25 | Grand Total,1034455.0,1034455.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 15,claims_paid_policies,2021-22 | Private,230032.0,237245.0,7213.0,WARN,"Verified IRDAI source quirk: Exide Life row omitted post-merger (Oct 2022), though included in IRDAI 2021-23 totals"
+Total Reconciliation,Table 15,claims_paid_policies,2022-23 | Private,149780.0,151843.0,2063.0,WARN,"Verified IRDAI source quirk: Exide Life row omitted post-merger (Oct 2022), though included in IRDAI 2021-23 totals"
+Total Reconciliation,Table 15,claims_paid_policies,2023-24 | Private,153297.0,153297.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 15,claims_paid_policies,2024-25 | Private,163735.0,163735.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 15,claims_paid_policies,2021-22 | Grand Total,1579897.0,1587110.0,7213.0,WARN,"Verified IRDAI source quirk: Exide Life row omitted post-merger (Oct 2022), though included in IRDAI 2021-23 totals"
+Total Reconciliation,Table 15,claims_paid_policies,2022-23 | Grand Total,1058356.0,1060419.0,2063.0,WARN,"Verified IRDAI source quirk: Exide Life row omitted post-merger (Oct 2022), though included in IRDAI 2021-23 totals"
+Total Reconciliation,Table 15,claims_paid_policies,2023-24 | Grand Total,982615.0,982615.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 15,claims_paid_policies,2024-25 | Grand Total,1011880.0,1011880.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 15,claims_paid_amount_cr,2021-22 | Private,17102.3841,17409.1929,306.8088,WARN,"Verified IRDAI source quirk: Exide Life row omitted post-merger (Oct 2022), though included in IRDAI 2021-23 totals"
+Total Reconciliation,Table 15,claims_paid_amount_cr,2022-23 | Private,10117.6265,10218.1494,100.5229,WARN,"Verified IRDAI source quirk: Exide Life row omitted post-merger (Oct 2022), though included in IRDAI 2021-23 totals"
+Total Reconciliation,Table 15,claims_paid_amount_cr,2023-24 | Private,11004.7435,11004.7435,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 15,claims_paid_amount_cr,2024-25 | Private,12903.4696,12903.4696,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 15,claims_paid_amount_cr,2021-22 | Grand Total,45510.7641,45817.5729,306.8088,WARN,"Verified IRDAI source quirk: Exide Life row omitted post-merger (Oct 2022), though included in IRDAI 2021-23 totals"
+Total Reconciliation,Table 15,claims_paid_amount_cr,2022-23 | Grand Total,28515.3965,28615.9194,100.5229,WARN,"Verified IRDAI source quirk: Exide Life row omitted post-merger (Oct 2022), though included in IRDAI 2021-23 totals"
+Total Reconciliation,Table 15,claims_paid_amount_cr,2023-24 | Grand Total,28867.6135,28867.6135,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 15,claims_paid_amount_cr,2024-25 | Grand Total,33696.8396,33696.8396,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2015-16 | Public,50644.24,50644.24,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2016-17 | Public,63060.1066,63060.1066,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2017-18 | Public,70569.7766,70569.7766,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2018-19 | Public,71693.1504,71693.1504,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2019-20 | Public,76539.0485,76539.0485,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2020-21 | Public,75211.2942,75211.2942,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2021-22 | Public,78335.4453,78335.4453,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2022-23 | Public,86324.8089,86324.8089,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2023-24 | Public,94191.2026,94191.2026,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2024-25 | Public,99225.3057,99225.3057,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2015-16 | Private,36314.53,39694.07,3379.54,WARN,Verified IRDAI source quirk: Pre-merger HDFC ERGO (prior to L&T GI merger Jan 2017) omitted from rows but in Private Total
+Total Reconciliation,Table 40,gross_direct_premium_cr,2016-17 | Private,49840.5131,53804.96,3964.4469,WARN,Verified IRDAI source quirk: Pre-merger HDFC ERGO (prior to L&T GI merger Jan 2017) omitted from rows but in Private Total
+Total Reconciliation,Table 40,gross_direct_premium_cr,2017-18 | Private,65419.8154,65419.8154,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2018-19 | Private,81287.1606,81287.1606,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2019-20 | Private,90743.9433,90743.9433,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2020-21 | Private,98000.9632,98000.9632,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2021-22 | Private,109753.3694,109753.3694,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2022-23 | Private,131941.834,131941.834,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2023-24 | Private,155090.1922,155090.1922,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2024-25 | Private,162897.6757,162897.6757,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2015-16 | Specialized,4841.95,4841.95,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2016-17 | Specialized,8247.1849,8247.1849,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2017-18 | Specialized,9133.8072,9133.8072,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2018-19 | Specialized,8148.4182,8148.4182,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2019-20 | Specialized,10436.7094,10436.7094,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2020-21 | Specialized,13114.852,13114.852,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2021-22 | Specialized,15046.8268,15046.8268,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2022-23 | Specialized,15817.3206,15817.3206,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2023-24 | Specialized,11211.343,11211.343,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2024-25 | Specialized,11108.0979,11108.0979,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2015-16 | Stand-Alone Health,4152.67,4152.67,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2016-17 | Stand-Alone Health,5857.8306,5857.8306,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2017-18 | Stand-Alone Health,8314.2807,8314.2807,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2018-19 | Stand-Alone Health,11354.0364,11354.0364,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2019-20 | Stand-Alone Health,14472.893,14472.893,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2020-21 | Stand-Alone Health,15755.1913,15755.1913,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2021-22 | Stand-Alone Health,20867.1768,20867.1768,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2022-23 | Stand-Alone Health,26243.8527,26243.8527,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2023-24 | Stand-Alone Health,33119.3024,33119.3024,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2024-25 | Stand-Alone Health,38435.2537,38435.2537,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2015-16 | Grand Total,95953.39,99332.93,3379.54,WARN,Verified IRDAI source quirk: Pre-merger HDFC ERGO (prior to L&T GI merger Jan 2017) omitted from rows but in Private Total
+Total Reconciliation,Table 40,gross_direct_premium_cr,2016-17 | Grand Total,127005.6352,130970.09,3964.4548,WARN,Verified IRDAI source quirk: Pre-merger HDFC ERGO (prior to L&T GI merger Jan 2017) omitted from rows but in Private Total
+Total Reconciliation,Table 40,gross_direct_premium_cr,2017-18 | Grand Total,153437.6799,153437.6799,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2018-19 | Grand Total,172482.7656,172482.7656,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2019-20 | Grand Total,192192.5942,192192.5942,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2020-21 | Grand Total,202082.3007,202082.3007,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2021-22 | Grand Total,224002.8182,224002.8182,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2022-23 | Grand Total,260327.8161,260327.8161,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2023-24 | Grand Total,293612.0402,293612.0402,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 40,gross_direct_premium_cr,2024-25 | Grand Total,311666.3329,311666.3329,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2018-19 | Public,55593.8457,55593.8457,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2019-20 | Public,57880.5425,57880.5425,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2020-21 | Public,62420.1229,62420.1229,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2021-22 | Public,66561.9163,66561.9163,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2022-23 | Public,71345.8254,71345.8254,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2023-24 | Public,80188.3387,80188.3387,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2024-25 | Public,83668.9751,83668.9751,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2018-19 | Private,47405.7921,47405.7921,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2019-20 | Private,55586.7872,55586.7872,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2020-21 | Private,58570.168,58570.168,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2021-22 | Private,67624.634,67624.634,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2022-23 | Private,80130.6563,80130.6563,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2023-24 | Private,95549.5679,95549.5679,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2024-25 | Private,106607.4674,106607.4674,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2018-19 | Specialized,2506.08,2506.08,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2019-20 | Specialized,2677.464,2677.464,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2020-21 | Specialized,7643.7364,7643.7364,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2021-22 | Specialized,7728.5926,7728.5926,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2022-23 | Specialized,7706.5172,7706.5172,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2023-24 | Specialized,6915.8571,6915.8571,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2024-25 | Specialized,6137.7944,6137.7944,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2018-19 | Stand-Alone Health,7828.0586,7828.0586,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2019-20 | Stand-Alone Health,10034.203,10034.203,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2020-21 | Stand-Alone Health,8987.1857,8987.1857,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2021-22 | Stand-Alone Health,16087.077,16087.077,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2022-23 | Stand-Alone Health,20811.9692,20811.9692,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2023-24 | Stand-Alone Health,26137.5543,26137.5543,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,net_earned_premium_cr,2024-25 | Stand-Alone Health,31123.9263,31123.9263,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2018-19 | Public,57514.8957,57514.8957,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2019-20 | Public,56887.4952,56887.4952,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2020-21 | Public,54604.6793,54604.6793,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2021-22 | Public,67986.4595,67986.4595,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2022-23 | Public,70643.4808,70643.4808,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2023-24 | Public,77970.8268,77970.8268,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2024-25 | Public,81410.8061,81410.8061,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2018-19 | Private,36120.881,36120.881,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2019-20 | Private,41977.6201,41977.6201,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2020-21 | Private,42984.7798,42984.7798,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2021-22 | Private,52713.9726,52713.9726,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2022-23 | Private,60201.5665,60201.5665,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2023-24 | Private,73084.5497,73084.5497,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2024-25 | Private,82625.2768,82625.2768,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2018-19 | Specialized,2664.799,2664.799,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2019-20 | Specialized,3089.7086,3089.7086,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2020-21 | Specialized,7181.2905,7181.2905,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2021-22 | Specialized,7146.9447,7146.9447,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2022-23 | Specialized,5680.4035,5680.4035,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2023-24 | Specialized,4604.4612,4604.4612,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2024-25 | Specialized,3375.1474,3375.1474,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2018-19 | Stand-Alone Health,4750.4315,4750.4315,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2019-20 | Stand-Alone Health,6435.4305,6435.4305,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2020-21 | Stand-Alone Health,6779.0888,6779.0888,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2021-22 | Stand-Alone Health,12718.5861,12718.5861,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2022-23 | Stand-Alone Health,12787.2776,12787.2776,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2023-24 | Stand-Alone Health,16630.6152,16630.6152,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,claims_incurred_net_cr,2024-25 | Stand-Alone Health,21181.5431,21181.5431,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2018-19 | Public,-18532.9549,-18532.9549,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2019-20 | Public,-18741.3466,-18741.3466,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2020-21 | Public,-13497.7516,-13497.7516,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2021-22 | Public,-20443.554,-20443.554,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2022-23 | Public,-25316.5568,-25316.5568,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2023-24 | Public,-18862.4725,-18862.4725,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2024-25 | Public,-18366.3736,-18366.3736,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2018-19 | Private,-2889.869,-2889.869,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2019-20 | Private,-3647.2282,-3647.2282,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2020-21 | Private,-4052.8336,-4052.8336,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2021-22 | Private,-8158.2525,-8158.2525,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2022-23 | Private,-8698.8076,-8698.8076,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2023-24 | Private,-10758.3697,-10758.3697,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2024-25 | Private,-12397.9667,-12397.9667,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2018-19 | Specialized,-328.4534,-328.4534,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2019-20 | Specialized,-680.0744,-680.0744,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2020-21 | Specialized,-114.5913,-114.5913,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2021-22 | Specialized,55.5592,55.5592,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2022-23 | Specialized,1746.6931,1746.6931,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2023-24 | Specialized,1788.3914,1788.3914,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2024-25 | Specialized,2123.8472,2123.8472,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2018-19 | Stand-Alone Health,-568.222,-568.222,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2019-20 | Stand-Alone Health,-651.2034,-651.2034,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2020-21 | Stand-Alone Health,-2373.6529,-2373.6529,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2021-22 | Stand-Alone Health,-3263.3386,-3263.3386,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2022-23 | Stand-Alone Health,-528.7993,-528.7993,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2023-24 | Stand-Alone Health,-722.8242,-722.8242,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 45,underwriting_profit_loss_cr,2024-25 | Stand-Alone Health,-1635.3227,-1635.3227,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 37,grievances_resolved,2015-16 | Private,145125.0,145125.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 37,grievances_resolved,2016-17 | Private,90751.0,90751.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 37,grievances_resolved,2017-18 | Private,77229.0,77229.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 37,grievances_resolved,2018-19 | Private,61254.0,61254.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 37,grievances_resolved,2019-20 | Private,53272.0,53272.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 37,grievances_resolved,2020-21 | Private,41286.0,41286.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 37,grievances_resolved,2021-22 | Private,40665.0,40665.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 37,grievances_resolved,2022-23 | Private,42418.0,42418.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 37,grievances_resolved,2023-24 | Private,39558.0,39558.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 37,grievances_resolved,2024-25 | Private,45771.0,45771.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 37,grievances_resolved,2015-16 | Grand Total,209875.0,209875.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 37,grievances_resolved,2016-17 | Grand Total,121535.0,121535.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 37,grievances_resolved,2017-18 | Grand Total,154413.0,154413.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 37,grievances_resolved,2018-19 | Grand Total,163381.0,163381.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 37,grievances_resolved,2019-20 | Grand Total,162425.0,162425.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 37,grievances_resolved,2020-21 | Grand Total,153740.0,153740.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 37,grievances_resolved,2021-22 | Grand Total,154896.0,154890.0,6.0,WARN,Minor IRDAI source rounding/reporting difference between entity rows and published total
+Total Reconciliation,Table 37,grievances_resolved,2022-23 | Grand Total,123606.0,123606.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 37,grievances_resolved,2023-24 | Grand Total,120579.0,120579.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 37,grievances_resolved,2024-25 | Grand Total,119875.0,119875.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2014-15 | Public,16062.0,16062.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2015-16 | Public,17717.0,17717.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2016-17 | Public,19049.0,19049.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2017-18 | Public,21776.0,21776.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2018-19 | Public,21851.0,21851.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2019-20 | Public,22655.0,22655.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2020-21 | Public,21348.0,21348.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2021-22 | Public,23456.0,23456.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2022-23 | Public,19532.0,19532.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2023-24 | Public,21514.0,21514.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2014-15 | Private,37715.0,37715.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2015-16 | Private,32828.0,32828.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2016-17 | Private,22933.0,22933.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2017-18 | Private,13754.0,13754.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2018-19 | Private,12092.0,12092.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2019-20 | Private,14369.0,14369.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2020-21 | Private,17497.0,17601.0,104.0,WARN,Minor IRDAI source rounding/reporting difference between entity rows and published total
+Total Reconciliation,Table 56,grievances_resolved,2021-22 | Private,24597.0,24772.0,175.0,WARN,Minor IRDAI source rounding/reporting difference between entity rows and published total
+Total Reconciliation,Table 56,grievances_resolved,2022-23 | Private,31317.0,31462.0,145.0,WARN,Minor IRDAI source rounding/reporting difference between entity rows and published total
+Total Reconciliation,Table 56,grievances_resolved,2023-24 | Private,35935.0,35935.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2014-15 | Specialized,43.0,43.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2015-16 | Specialized,1.0,1.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2016-17 | Specialized,11.0,11.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2017-18 | Specialized,8.0,8.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2018-19 | Specialized,80.0,80.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2019-20 | Specialized,44.0,44.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2020-21 | Specialized,108.0,108.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2021-22 | Specialized,207.0,207.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2022-23 | Specialized,1249.0,1249.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2023-24 | Specialized,1535.0,1535.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2014-15 | Stand-Alone Health,5603.0,2972.0,2631.0,WARN,"Verified IRDAI source quirk: Star Health row (2,631 in 14-15; 7,166 in 15-16) omitted by IRDAI in SAHI subtotal"
+Total Reconciliation,Table 56,grievances_resolved,2015-16 | Stand-Alone Health,9665.0,2499.0,7166.0,WARN,"Verified IRDAI source quirk: Star Health row (2,631 in 14-15; 7,166 in 15-16) omitted by IRDAI in SAHI subtotal"
+Total Reconciliation,Table 56,grievances_resolved,2016-17 | Stand-Alone Health,10296.0,10296.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2017-18 | Stand-Alone Health,7597.0,7597.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2018-19 | Stand-Alone Health,9781.0,9781.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2019-20 | Stand-Alone Health,12826.0,12826.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2020-21 | Stand-Alone Health,8820.0,8820.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2021-22 | Stand-Alone Health,16190.0,16190.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2022-23 | Stand-Alone Health,24716.0,24716.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2023-24 | Stand-Alone Health,34176.0,34176.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2014-15 | Grand Total,59423.0,59423.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2015-16 | Grand Total,60211.0,60211.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2016-17 | Grand Total,52289.0,52289.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2017-18 | Grand Total,43135.0,43135.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2018-19 | Grand Total,43804.0,43807.0,3.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2019-20 | Grand Total,49894.0,49894.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2020-21 | Grand Total,47773.0,47877.0,104.0,WARN,Minor IRDAI source rounding/reporting difference between entity rows and published total
+Total Reconciliation,Table 56,grievances_resolved,2021-22 | Grand Total,64450.0,64625.0,175.0,WARN,Minor IRDAI source rounding/reporting difference between entity rows and published total
+Total Reconciliation,Table 56,grievances_resolved,2022-23 | Grand Total,76814.0,76959.0,145.0,WARN,Minor IRDAI source rounding/reporting difference between entity rows and published total
+Total Reconciliation,Table 56,grievances_resolved,2023-24 | Grand Total,93160.0,93160.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2024-25 | Specialized,1224.0,1224.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2024-25 | Public,30723.0,30723.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2024-25 | Stand-Alone Health,45641.0,45641.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2024-25 | Private,97032.0,97032.0,0.0,PASS,Exact match within tolerance
+Total Reconciliation,Table 56,grievances_resolved,2024-25 | Grand Total,127755.0,127755.0,0.0,PASS,Exact match within tolerance
+Accounting Identity,Table 15 (Claims),Pending_Start + Intimated == Total_Claims (Policies),97 insurer-year rows,0.0,0.0,0.0,PASS,Exact match within tolerance
+Accounting Identity,Table 15 (Claims),Paid+Repudiated+Rejected+Unclaimed+Closing == Total_Claims,97 insurer-year rows,0.0,0.0,0.0,PASS,Exact match within tolerance
+Accounting Identity,Table 45 (Underwriting),NEP - Claims - Expenses - PremDef == UW Profit/Loss (Rs Cr),242 insurer-year rows,0.0,0.0,0.0,PASS,Exact match within tolerance

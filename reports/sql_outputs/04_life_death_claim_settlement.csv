@@ -1,0 +1,23 @@
+canonical_name,sector,total_claims,claims_paid,claims_repudiated_or_rejected,claim_settlement_count_pct,claim_settlement_amount_pct,repudiation_rejection_pct
+Bandhan Life Insurance Ltd.,Private,365,364,1,99.73,99.8,0.27
+Axis Max Life Insurance Ltd.,Private,20225,20165,60,99.7,97.39,0.3
+HDFC Life Insurance Co. Ltd.,Private,19729,19666,58,99.68,97.96,0.29
+PNB MetLife India Insurance Co. Ltd.,Private,5639,5615,24,99.57,99.3,0.43
+Canara HSBC Life Insurance Co. Ltd.,Private,2787,2771,16,99.43,99.08,0.57
+Tata AIA Life Insurance Co. Ltd.,Private,8577,8526,49,99.41,98.38,0.57
+ICICI Prudential Life Insurance Co. Ltd.,Private,12405,12319,82,99.31,98.06,0.66
+Bajaj Allianz Life Insurance Co. Ltd.,Private,14094,13994,96,99.29,93.04,0.68
+Edelweiss Life Insurance Co. Ltd.,Private,560,556,4,99.29,98.34,0.71
+Bharti AXA Life Insurance Co. Ltd.,Private,2085,2068,17,99.18,98.41,0.82
+Pramerica Life Insurance Co. Ltd.,Private,728,722,5,99.18,97.87,0.69
+Aviva Life Insurance Co. India Ltd.,Private,754,747,7,99.07,98.46,0.93
+Reliance Nippon Life Insurance Co. Ltd.,Private,8376,8286,88,98.93,92.04,1.05
+Star Union Dai-ichi Life Insurance Co. Ltd.,Private,2413,2385,26,98.84,96.93,1.08
+Aditya Birla Sun Life Insurance Co. Ltd.,Private,6361,6275,80,98.65,96.22,1.26
+Kotak Mahindra Life Insurance Co. Ltd.,Private,4678,4613,62,98.61,95.88,1.33
+Ageas Federal Life Insurance Co. Ltd.,Private,1145,1128,14,98.52,95.83,1.22
+SBI Life Insurance Co. Ltd.,Private,44949,44205,524,98.34,95.26,1.17
+Shriram Life Insurance Co. Ltd.,Private,4852,4770,75,98.31,81.71,1.55
+IndiaFirst Life Insurance Co. Ltd.,Private,3706,3640,61,98.22,95.98,1.65
+Future Generali India Life Insurance Co. Ltd.,Private,938,920,18,98.08,96.25,1.92
+Life Insurance Corporation of India,Public,869086,848145,15964,97.59,96.08,1.84
